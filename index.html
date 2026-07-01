@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Altura Propiedades | Real Estate Premium</title>
+  <meta name="description" content="Inmobiliaria premium con propiedades exclusivas para alquilar y comprar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header" id="header">
+    <a class="brand" href="#inicio" aria-label="Altura Propiedades">
+      <span class="brand-mark">AP</span>
+      <span><b>ALTURA</b><small>Propiedades</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#alquilar">Alquilar</a>
+      <a href="#comprar">Comprar</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto" class="nav-cta">Consultar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Real Estate Premium</p>
+        <h1>Propiedades que elevan tu forma de vivir.</h1>
+        <p>Una selección elegante de apartamentos y casas para alquilar o comprar, con atención personalizada y presentación profesional.</p>
+        <div class="hero-actions">
+          <a href="#alquilar" class="btn primary">Ver propiedades</a>
+          <a href="#contacto" class="btn ghost">Hablar con asesor</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features section">
+      <article class="feature reveal"><span>◇</span><h3>Selección premium</h3><p>Propiedades elegidas por diseño, ubicación y potencial.</p></article>
+      <article class="feature reveal"><span>⌖</span><h3>Mejores zonas</h3><p>Opciones destacadas para vivir, invertir o alquilar.</p></article>
+      <article class="feature reveal"><span>✦</span><h3>Asesoramiento</h3><p>Acompañamiento profesional desde la consulta hasta la visita.</p></article>
+      <article class="feature reveal"><span>▱</span><h3>Confianza</h3><p>Información clara, estética cuidada y contacto directo.</p></article>
+    </section>
+
+    <section class="section listings" id="alquilar">
+      <div class="section-title reveal">
+        <span></span><p>Alquilar</p><span></span>
+      </div>
+      <div class="cards">
+        <article class="property-card reveal" data-property="apto2">
+          <div class="image-wrap"><img src="assets/apto2-01.webp" alt="Apartamento con vista al mar" /><span class="tag">Apartamento</span></div>
+          <div class="card-body">
+            <p class="location">Punta del Este</p>
+            <h3>Apartamento con vista al mar</h3>
+            <div class="details"><span>2 dorm.</span><span>2 baños</span><span>95 m²</span></div>
+            <p class="price">USD 1.850 / mes</p>
+            <button class="outline open-modal">Ver detalles</button>
+          </div>
+        </article>
+        <article class="property-card reveal" data-property="casa1">
+          <div class="image-wrap"><img src="assets/casa1-01.webp" alt="Casa mediterránea con jardín y piscina" /><span class="tag">Casa</span></div>
+          <div class="card-body">
+            <p class="location">Carrasco</p>
+            <h3>Casa mediterránea con jardín</h3>
+            <div class="details"><span>4 dorm.</span><span>3 baños</span><span>280 m²</span></div>
+            <p class="price">USD 3.600 / mes</p>
+            <button class="outline open-modal">Ver detalles</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section listings dark" id="comprar">
+      <div class="section-title reveal">
+        <span></span><p>Comprar</p><span></span>
+      </div>
+      <div class="cards">
+        <article class="property-card reveal" data-property="apto1">
+          <div class="image-wrap"><img src="assets/apto1-02.webp" alt="Penthouse premium con terraza" /><span class="tag">Apartamento</span></div>
+          <div class="card-body">
+            <p class="location">Pocitos</p>
+            <h3>Penthouse con terraza panorámica</h3>
+            <div class="details"><span>3 dorm.</span><span>2 baños</span><span>145 m²</span></div>
+            <p class="price">USD 420.000</p>
+            <button class="outline open-modal">Ver detalles</button>
+          </div>
+        </article>
+        <article class="property-card reveal" data-property="casa2">
+          <div class="image-wrap"><img src="assets/casa2-01.webp" alt="Villa moderna con piscina" /><span class="tag">Casa</span></div>
+          <div class="card-body">
+            <p class="location">Barra de Carrasco</p>
+            <h3>Villa de diseño con piscina</h3>
+            <div class="details"><span>5 dorm.</span><span>4 baños</span><span>360 m²</span></div>
+            <p class="price">USD 890.000</p>
+            <button class="outline open-modal">Ver detalles</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split" id="servicios">
+      <div class="split-text reveal">
+        <p class="eyebrow">Servicios</p>
+        <h2>Gestión inmobiliaria con imagen de alto valor.</h2>
+        <p>Creamos una experiencia visual premium para que cada propiedad se perciba con más confianza, claridad y deseo.</p>
+        <ul>
+          <li>Publicación profesional de inmuebles.</li>
+          <li>Coordinación de visitas por WhatsApp.</li>
+          <li>Asesoramiento para compra, alquiler e inversión.</li>
+        </ul>
+      </div>
+      <div class="split-image reveal"><img src="assets/casa2-06.webp" alt="Interior premium de casa moderna" /></div>
+    </section>
+
+    <section class="stats" id="nosotros">
+      <div class="stat reveal"><strong data-count="500">0</strong><span>Propiedades gestionadas</span></div>
+      <div class="stat reveal"><strong data-count="18">0</strong><span>Años de experiencia</span></div>
+      <div class="stat reveal"><strong data-count="98">0</strong><span>% clientes satisfechos</span></div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="contact-card reveal">
+        <p class="eyebrow">Contacto</p>
+        <h2>¿Buscás una propiedad a medida?</h2>
+        <p>Contanos qué necesitás y coordinamos una visita o asesoramiento personalizado.</p>
+        <form id="contactForm">
+          <input type="text" placeholder="Nombre" required>
+          <input type="email" placeholder="Email" required>
+          <select required>
+            <option value="">Estoy interesado en...</option>
+            <option>Alquilar apartamento</option>
+            <option>Alquilar casa</option>
+            <option>Comprar apartamento</option>
+            <option>Comprar casa</option>
+          </select>
+          <textarea placeholder="Mensaje" rows="4"></textarea>
+          <button class="btn primary" type="submit">Enviar consulta</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="brand footer-brand"><span class="brand-mark">AP</span><span><b>ALTURA</b><small>Propiedades</small></span></div>
+    <p>Montevideo, Uruguay · @alturapropiedades</p>
+    <p>Diseñado con ❤ por LC Web Studio</p>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/59899366787" target="_blank" aria-label="WhatsApp">☘</a>
+
+  <div class="modal" id="propertyModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-panel">
+      <button class="modal-close" id="modalClose">×</button>
+      <div class="modal-gallery" id="modalGallery"></div>
+      <div class="modal-info">
+        <p class="eyebrow" id="modalType"></p>
+        <h2 id="modalTitle"></h2>
+        <p id="modalLocation"></p>
+        <div class="modal-details" id="modalDetails"></div>
+        <p class="modal-price" id="modalPrice"></p>
+        <p id="modalDesc"></p>
+        <a class="btn primary" href="https://wa.me/59899366787" target="_blank">Consultar por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
